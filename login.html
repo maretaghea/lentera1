@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login — Desa Kleteran</title>
+  <meta name="description" content="Masuk atau buat akun Sistem Informasi Pertanahan Desa Kleteran." />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body data-page="login">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="LIS Kleteran, ke beranda">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/logomagelang.png?v=2" alt="" />
+        <img src="assets/undip.png?v=2" alt="" />
+      </span>
+      <span class="brand-text"><strong>Desa Kleteran</strong><small>Sistem Informasi Pertanahan</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link" href="index.html">Beranda</a>
+      <a class="nav-link" href="profile.html">Profil</a>
+      <a class="nav-link active" href="login.html">Login</a>
+      <a class="nav-link" href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-aside">
+      <p class="eyebrow"><span class="chapter">03</span> Akses Sistem</p>
+      <h1>Portal Administrasi<br /><em>Pertanahan Desa.</em></h1>
+      <p class="lead">Masuk dengan akun terdaftar untuk membuka peta interaktif Desa Kleteran. Buat akun terlebih dahulu apabila Anda belum pernah mendaftar.</p>
+
+      <a class="continue-link" href="profile.html">
+        Jelajahi tanpa masuk
+        <span aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-tabs" role="tablist" aria-label="Jenis akses">
+        <button class="auth-tab active" type="button" data-form="login" role="tab" aria-selected="true">Masuk</button>
+        <button class="auth-tab" type="button" data-form="register" role="tab" aria-selected="false">Buat akun</button>
+      </div>
+
+      <form class="auth-form" id="loginForm" novalidate>
+        <h2>Selamat datang kembali</h2>
+        <p class="form-intro">Gunakan akun yang telah terdaftar untuk melanjutkan.</p>
+       <label class="field">
+  <span>Alamat email</span>
+  <input
+    type="email"
+    name="identity"
+    autocomplete="username"
+    placeholder="nama@email.com"
+    required
+  />
+</label>
+        <label class="field"><span>Kata sandi</span><input type="password" name="password" autocomplete="current-password" placeholder="••••••••" required /></label>
+        <div class="form-row">
+          <label class="check"><input type="checkbox" name="remember" /> <span>Ingat saya</span></label>
+          <a href="contact.html" class="inline-link">Butuh bantuan?</a>
+        </div>
+        <button class="btn btn-primary block" type="submit">Masuk</button>
+        <p class="form-foot">Belum punya akun? <button class="inline-btn" type="button" data-switch="register">Buat akun baru</button></p>
+      </form>
+
+      <form class="auth-form" id="registerForm" novalidate hidden>
+        <h2>Buat akun baru</h2>
+        <p class="form-intro">Daftar untuk mendapatkan akses guest ke peta interaktif.</p>
+        <label class="field"><span>Nama lengkap</span><input type="text" name="name" placeholder="Nama pengguna" required /></label>
+        <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" placeholder="nama@kleteran.desa.id" required /></label>
+        <label class="field"><span>Kata sandi</span><input type="password" name="password" autocomplete="new-password" placeholder="Minimal 8 karakter" required /></label>
+        <label class="field"><span>Ulangi kata sandi</span><input type="password" name="confirm" autocomplete="new-password" placeholder="••••••••" required /></label>
+        <button class="btn btn-primary block" type="submit">Daftar akun</button>
+        <p class="form-foot">Sudah punya akun? <button class="inline-btn" type="button" data-switch="login">Masuk</button></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Tim Sistem Informasi Pertanahan · Desa Kleteran</span>
+    <a href="profile.html">Lanjut tanpa login →</a>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="supabase-config.js?v=2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0"></script>
+  <script src="assets/js/supabase-auth.js?v=5"></script>
+  <script src="app.js?v=10"></script>
+</body>
+</html>

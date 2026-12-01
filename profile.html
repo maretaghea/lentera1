@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profil Wilayah — Desa Kleteran</title>
+  <meta name="description" content="Profil demografi Desa Kleteran: penduduk per dusun, mata pencaharian, agama, rasio jenis kelamin, dan rasio ketergantungan." />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body data-page="profile">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="LIS Kleteran, ke beranda">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/logomagelang.png?v=2" alt="" />
+        <img src="assets/undip.png?v=2" alt="" />
+      </span>
+      <span class="brand-text"><strong>Desa Kleteran</strong><small>Sistem Informasi Pertanahan</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link" href="index.html">Beranda</a>
+      <a class="nav-link active" href="profile.html">Profil</a>
+      <a class="nav-link" href="login.html">Login</a>
+      <a class="nav-link" href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <p class="eyebrow"><span class="chapter">02</span> Profil daerah</p>
+      <h1>Demografi &amp; Struktur Penduduk</h1>
+      <p class="lead">Gambaran statistik kependudukan Desa Kleteran yang mencakup persebaran penduduk per-dusun, komposisi rasio jenis kelamin, serta struktur usia produktif.</p>
+    </section>
+
+    <section class="profile-body">
+      <div class="kpi-strip" id="kpiStrip" aria-label="Indikator utama"></div>
+
+      <div class="charts">
+        <article class="chart-card wide">
+          <div class="chart-head">
+            <div><h3>Penduduk menurut Dusun</h3><p>Jiwa per dusun</p></div>
+          </div>
+          <div class="chart-canvas tall" id="chartHamlet"></div>
+          <p class="chart-foot">Kleteran I dan Kleteran II ditampilkan terpisah. Total 2.503 jiwa (1.268 laki-laki, 1.235 perempuan).</p>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div><h3>Penduduk menurut Mata Pencaharian</h3><p>Dengan satuan jiwa.</p></div>
+          </div>
+          <div class="chart-canvas extra-tall" id="chartOccupation"></div>
+          <p class="chart-foot">Total 2.505 jiwa.</p>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div><h3>Penduduk menurut Agama</h3><p>Jiwa · Seluruh Penduduk</p></div>
+          </div>
+          <div class="chart-canvas" id="chartReligion"></div>
+          <p class="chart-foot">Total 2.594 jiwa.</p>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div><h3>Rasio Jenis Kelamin</h3><p>Laki-laki per 100 perempuan · Tahun 2025</p></div>
+          </div>
+          <div class="chart-canvas" id="chartSex"></div>
+          <p class="chart-foot">1.277 laki-laki dan 1.262 perempuan menghasilkan rasio 101,2</p>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div><h3>Rasio Ketergantungan</h3><p>Per 100 penduduk usia kerja</p></div>
+          </div>
+          <div class="chart-canvas" id="chartDependency"></div>
+          <p class="chart-foot"></p>
+        </article>
+      </div>
+
+      <div class="profile-actions">
+        <button class="btn btn-primary" id="downloadCsv" type="button">Unduh ringkasan CSV</button>
+        <a class="btn btn-ghost" href="login.html">Masuk untuk mengelola data</a>
+      </div>
+
+      <details class="source-panel" id="sourcePanel">
+        <summary>Catatan sumber &amp; keselarasan data</summary>
+        <div class="source-body">
+          <p>Seluruh data yang ditampilkan diambil dari berkas <strong>Profil Desa Kleteran</strong> hasil survei.</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Tim Sistem Informasi Pertanahan · Desa Kleteran</span>
+    <a href="index.html">← Kembali ke beranda</a>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

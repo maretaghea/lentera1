@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beranda — Desa Kleteran</title>
+  <meta name="description" content="Beranda Sistem Informasi Pertanahan Desa Kleteran, Kecamatan Grabag, Kabupaten Magelang." />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Desa Kleteran, ke beranda">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/logomagelang.png?v=2" alt="" />
+        <img src="assets/undip.png?v=2" alt="" />
+      </span>
+      <span class="brand-text"><strong>Desa Kleteran</strong><small>Sistem Informasi Pertanahan</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link active" href="index.html">Beranda</a>
+      <a class="nav-link" href="profile.html">Profil</a>
+      <a class="nav-link" href="login.html">Login</a>
+      <a class="nav-link" href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="chapter">01</span> Kecamatan Grabag, Kabupaten Magelang</p>
+        <h1>Desa <em>Kleteran</em></h1>
+        <p class="lead">Sistem Informasi Pertanahan berbasis web untuk pemetaan dan pengelolaan data Desa Kleteran. Menggabungkan gambaran umum wilayah, data demografis, dan dokumentasi lapangan dalam satu akses terpadu.</p>
+
+        <div class="quick-stats" aria-label="Ringkasan wilayah">
+          <div class="stat"><strong>130,03 <span>ha</span></strong><small>Luas wilayah</small></div>
+          <div class="stat"><strong>4</strong><small>Dusun</small></div>
+          <div class="stat"><strong>5 / 21</strong><small>RW / RT</small></div>
+          <div class="stat"><strong>2.503</strong><small>Jiwa</small></div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="profile.html">Profil Wilayah <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="peta.html">Peta Interaktif</a>
+        </div>
+      </div>
+
+      <figure class="hero-visual">
+        <img src="assets/bg.jpeg" alt="Pemandangan wilayah Desa Kleteran" />
+      </figure>
+    </section>
+
+    <section class="gallery" id="galeri">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="chapter">02</span> Dokumentasi wilayah</p>
+          <h2>Poster &amp; Gambar Wilayah</h2>
+        </div>
+        <p class="section-intro">Sajian media visual dan poster tematik yang merangkum kondisi fisik, tata ruang, serta karakteristik Desa Kleteran secara informatif.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <div class="gallery-frame" style="overflow: hidden;">
+            <iframe
+              title="Peta Jalan Desa Kleteran, Kecamatan Grabag"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=110.3295%2C-7.3755%2C110.3435%2C-7.3655&amp;layer=mapnik&amp;marker=-7.370517%2C110.336548"
+              style="border: 0; width: 100%; aspect-ratio: 4 / 3; display: block;"
+              loading="lazy">
+            </iframe>
+          </div>
+          <figcaption>
+            <strong>Peta Wilayah Desa Kleteran</strong>
+            <small>Visualisasi jaringan jalan & permukiman · <a href="https://www.openstreetmap.org/?mlat=-7.370517&amp;mlon=110.336548#map=16/-7.370517/110.336548" target="_blank" rel="noopener">Buka peta penuh ↗</a></small>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-frame"><img src="assets/balai.jpg" alt="Ilustrasi kantor desa bergaya joglo" /></div>
+          <figcaption><strong>Balai Desa</strong><small>Jl. Telaga Bleder Jl. Paingan No.2, Tegalrandu, Kleteran, Kec. Grabag, Kabupaten Magelang, Jawa Tengah 56196</small></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-frame"><img src="assets/banyu.jpeg" alt="Ilustrasi petani di sawah saat matahari terbit" /></div>
+          <figcaption><strong>Banyu Langit Argo Park & Kolam Renang</strong><small>Jl. Sunan Geseng No.01, Janggelan, Kleteran, Kec. Grabag, Kabupaten Magelang, Jawa Tengah 56196</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="page-links" aria-label="Akses cepat">
+      <a class="page-link" href="profile.html"><span>02</span><strong>Profil Wilayah</strong><small>Demografi dan rasio kependudukan</small></a>
+      <a class="page-link" href="login.html"><span>03</span><strong>Login</strong><small>Masuk atau buat akun baru</small></a>
+      <a class="page-link" href="contact.html"><span>04</span><strong>Kontak</strong><small>Informasi instansi terkait</small></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Tim Sistem Informasi Pertanahan · Desa Kleteran</span>
+    <a href="contact.html">Hubungi instansi →</a>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

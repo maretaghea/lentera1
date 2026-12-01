@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Administrasi — Desa Kleteran</title>
+  <meta name="description" content="Pengelolaan akun administrator Sistem Informasi Pertanahan Desa Kleteran." />
+  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="assets/css/admin.css?v=1" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="LIS Kleteran, ke beranda">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/logomagelang.png?v=2" alt="" />
+        <img src="assets/undip.png?v=2" alt="" />
+      </span>
+      <span class="brand-text"><strong>Desa Kleteran</strong><small>Sistem Informasi Pertanahan</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi administrasi">
+      <a class="nav-link" href="peta.html">Peta</a>
+      <a class="nav-link active" href="admin.html" aria-current="page">Administrasi</a>
+      <button class="nav-link admin-logout" id="adminLogout" type="button">Keluar</button>
+    </nav>
+  </header>
+
+  <main class="admin-page">
+    <section class="admin-heading">
+      <p class="eyebrow"><span class="chapter">ADM</span> Administrasi sistem</p>
+      <h1>Pengelolaan akun</h1>
+      <p class="lead">Atur role dan status akun. Penghapusan permanen tidak dapat dibatalkan.</p>
+    </section>
+
+    <p class="admin-status" id="adminStatus" role="status" aria-live="polite">Memeriksa akses administrator...</p>
+
+    <section class="admin-card" aria-labelledby="accountsHeading">
+      <div class="admin-card-heading">
+        <div>
+          <h2 id="accountsHeading">Akun pengguna</h2>
+          <p>Pengguna baru mendapat role user. Hanya administrator yang dapat mengubah role atau status.</p>
+        </div>
+        <button class="btn" type="button" id="refreshUsers">Muat ulang</button>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Email</th>
+              <th>Role</th>
+              <th>Status</th>
+              <th>Terakhir masuk</th>
+              <th>Tindakan</th>
+            </tr>
+          </thead>
+          <tbody id="usersTable">
+            <tr><td colspan="5">Memuat daftar akun...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <p class="admin-back"><a class="inline-link" href="peta.html">← Kembali ke peta</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Tim Sistem Informasi Pertanahan · Desa Kleteran</span>
+    <a href="profile.html">Lanjut tanpa login →</a>
+  </footer>
+
+  <script src="supabase-config.js?v=1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0"></script>
+  <script src="assets/js/supabase-auth.js?v=4"></script>
+  <script src="assets/js/admin.js?v=2"></script>
+</body>
+</html>

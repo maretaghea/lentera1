@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kontak — Desa Kleteran</title>
+  <meta name="description" content="Informasi kontak instansi terkait Sistem Informasi Pertanahan Desa Kleteran." />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="LIS Kleteran, ke beranda">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/logomagelang.png?v=2" alt="" />
+        <img src="assets/undip.png?v=2" alt="" />
+      </span>
+      <span class="brand-text"><strong>Desa Kleteran</strong><small>Sistem Informasi Pertanahan</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link" href="index.html">Beranda</a>
+      <a class="nav-link" href="profile.html">Profil</a>
+      <a class="nav-link" href="login.html">Login</a>
+      <a class="nav-link active" href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <p class="eyebrow"><span class="chapter">04</span> TIM PENGEMBANG</p>
+      <h1>Hubungi kami</h1>
+      <p class="lead">Informasi tim penyusun dan saluran komunikasi Kelompok A1 selaku pengembang Sistem Informasi Pertanahan Desa Kleteran, Kecamatan Grabag, Kabupaten Magelang.</p>
+    </section>
+
+    <section class="contact-body">
+      <div class="contact-grid">
+        <article class="contact-card accent">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h1M14 10h1M9 13h1M14 13h1"/></svg>
+          </div>
+          <h2>TIM PENYUSUN</h2>
+          <p class="contact-main">KELOMPOK A1 - KELAS A<br />PTRP 2024</p>
+          <p class="contact-sub">D4 Perencanaan Tata Ruang dan Pertanahan · Universitas Diponegoro</p>
+        </article>
+
+        <article class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <h2>LOKASI KAMPUS</h2>
+          <p class="contact-main">[Sekolah Vokasi, Universitas Diponegoro]</p>
+          <p class="contact-sub">Jl. Prof. Soedarto, SH, Tembalang, Kota Semarang, Jawa Tengah 50275</p>
+        </article>
+
+        <article class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5c0 8 7 15 15 15l2-4-4-2-2 2c-3-1.5-5.5-4-7-7l2-2-2-4-4-2Z"/></svg>
+          </div>
+          <h2>NARAHUBUNG TIM</h2>
+          <p class="contact-main">[fakaagunidi@gmail.com & maretaghea@gmail.com]</p>
+        </article>
+
+        <article class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          </div>
+          <h2>Jam layanan</h2>
+          <p class="contact-main">Senin – Jumat</p>
+          <p class="contact-sub">10.00 – 16.00 WIB</p>
+        </article>
+      </div>
+
+      <div class="contact-lower">
+        <article class="location-card">
+          <h2>Lokasi wilayah kajian</h2>
+          <p>Desa Kleteran, Kecamatan Grabag, Kabupaten Magelang, Jawa Tengah.</p>
+          <p class="coords">7°21′58″S · 110°20′15″E</p>
+          <a class="btn btn-ghost" href="https://www.openstreetmap.org/?mlat=-7.36611&mlon=110.33750#map=14/-7.36611/110.33750" target="_blank" rel="noopener">Buka peta lokasi ↗</a>
+        </article>
+
+        <article class="message-card">
+          <h2>Kirim pesan</h2>
+          <form id="contactForm" novalidate>
+            <div class="field-pair">
+              <label class="field"><span>Nama</span><input type="text" name="name" placeholder="Nama Anda" required /></label>
+              <label class="field"><span>Email</span><input type="email" name="email" placeholder="nama@email.com" required /></label>
+            </div>
+            <label class="field"><span>Subjek</span><input type="text" name="subject" placeholder="Topik pesan" required /></label>
+            <label class="field"><span>Pesan</span><textarea name="message" rows="4" placeholder="Tulis pesan Anda..." required></textarea></label>
+            <button class="btn btn-primary" type="submit">Kirim pesan</button>
+            <p class="form-hint">Prototipe antarmuka — pesan tidak dikirim ke server.</p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Tim Sistem Informasi Pertanahan · Desa Kleteran</span>
+    <a href="profile.html">← Kembali ke profil</a>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
